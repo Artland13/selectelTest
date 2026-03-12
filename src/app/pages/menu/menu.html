@@ -1,0 +1,38 @@
+<main>
+  <header class="header">
+    <div class="header__title">
+      <p>Раздел: {{ title() }}</p>
+    </div>
+    <div class="header__info">
+      <p>Выбрано пунктов: {{ totalSelectedCount() }}</p>
+      <p>Общее значение: {{ totalOrderSum() }}</p>
+    </div>
+  </header>
+  <div class="container">
+    <aside class="aside">
+      <ul>
+        @for (table of tables(); track table.id; let idx = $index) {
+          <li
+            class="aside__item"
+            (click)="setActiveTable(idx)"
+            [class.aside__activeItem]="idx === activeTableIndex()"
+          >
+            {{ table.title }}
+          </li>
+        }
+      </ul>
+    </aside>
+    <section class="section">
+      <ul class="section__ul">
+        @for (item of activeTable()?.items; track item.id) {
+          <app-checkbox
+            [checked]="item.checked"
+            [title]="item.title"
+            [value]="item.value"
+            (checkedChange)="onCheckboxChange(item.id, $event)"
+          />
+        }
+      </ul>
+    </section>
+  </div>
+</main>

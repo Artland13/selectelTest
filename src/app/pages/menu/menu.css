@@ -1,0 +1,63 @@
+:host {
+  height: 100%;
+  display: block;
+}
+
+main {
+  height: 100%;
+  display: block;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid gray;
+  padding: 10px;
+  height: 40px;
+}
+
+.header__info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.container {
+  border: 1px solid gray;
+  display: grid;
+  grid-template-columns: 2fr 8fr;
+  align-items: start;
+  height: calc(100% - 40px);
+}
+
+.aside {
+  border: 1px solid gray;
+  padding: 10px;
+  height: 100%;
+}
+
+.aside__item {
+  cursor: pointer;
+  padding: 8px;
+  margin: 4px 0;
+  border-radius: 4px;
+}
+
+.aside__activeItem {
+  background-color: #e3f2fd;
+  font-weight: bold;
+}
+
+.section {
+  border: 1px solid gray;
+  padding: 10px;
+  height: 100%;
+  background-color: rgb(210, 210, 210);
+}
+
+.section__ul {
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,21 @@
+.checkbox {
+  display: flex;
+  align-items: start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox__info {
+  display: flex;
+  gap: 5px;
+}
+
+input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.checkbox__text__secondary {
+  color: rgba(0, 0, 0, 0.5);
+}

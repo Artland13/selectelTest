@@ -1,0 +1,27 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  height: 500px;
+  border: 1px solid gray;
+  padding: 50px;
+  border-radius: 20%;
+  text-align: center;
+  box-shadow: 2px 2px 2px gray;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.container__separator {
+  width: 100%;
+  border: 1px solid gray;
+}
